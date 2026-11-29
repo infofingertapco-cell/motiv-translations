@@ -1,0 +1,112 @@
+[
+{
+"id": "quotes_fr",
+"contentType": "quotes",
+"language": "fr",
+"languageName": "Français",
+"filename": "quotes_fr.json",
+"version": 1,
+"path": "FR_QUOTES_SHA/quotes_fr.json"
+},
+{
+"id": "affirmations_fr",
+"contentType": "affirmations",
+"language": "fr",
+"languageName": "Français",
+"filename": "affirmations_fr.json",
+"version": 1,
+"path": "FR_AFFIRMATIONS_SHA/affirmations_fr.json"
+},
+{
+"id": "poems_fr",
+"contentType": "poems",
+"language": "fr",
+"languageName": "Français",
+"filename": "poems_fr.json",
+"version": 1,
+"path": "FR_POEMS_SHA/poems_fr.json"
+},
+{
+"id": "quotes_es",
+"contentType": "quotes",
+"language": "es",
+"languageName": "Español",
+"filename": "quotes_es.json",
+"version": 1,
+"path": "ES_QUOTES_SHA/quotes_es.json"
+},
+{
+"id": "affirmations_es",
+"contentType": "affirmations",
+"language": "es",
+"languageName": "Español",
+"filename": "affirmations_es.json",
+"version": 1,
+"path": "ES_AFFIRMATIONS_SHA/affirmations_es.json"
+},
+{
+"id": "poems_es",
+"contentType": "poems",
+"language": "es",
+"languageName": "Español",
+"filename": "poems_es.json",
+"version": 1,
+"path": "ES_POEMS_SHA/poems_es.json"
+},
+{
+"id": "quotes_pt",
+"contentType": "quotes",
+"language": "pt",
+"languageName": "Português",
+"filename": "quotes_pt.json",
+"version": 1,
+"path": "PT_QUOTES_SHA/quotes_pt.json"
+},
+{
+"id": "affirmations_pt",
+"contentType": "affirmations",
+"language": "pt",
+"languageName": "Português",
+"filename": "affirmations_pt.json",
+"version": 1,
+"path": "PT_AFFIRMATIONS_SHA/affirmations_pt.json"
+},
+{
+"id": "poems_pt",
+"contentType": "poems",
+"language": "pt",
+"languageName": "Português",
+"filename": "poems_pt.json",
+"version": 1,
+"path": "PT_POEMS_SHA/poems_pt.json"
+},
+{
+"id": "quotes_de",
+"contentType": "quotes",
+"language": "de",
+"languageName": "Deutsch",
+"filename": "quotes_de.json",
+"version": 1,
+"path": "DE_QUOTES_SHA/quotes_de.json"
+},
+{
+"id": "affirmations_de",
+"contentType": "affirmations",
+"language": "de",
+"languageName": "Deutsch",
+"filename": "affirmations_de.json",
+"version": 1,
+"path": "DE_AFFIRMATIONS_SHA/affirmations_de.json"
+},
+{
+"id": "poems_de",
+"contentType": "poems",
+"language": "de",
+"languageName": "Deutsch",
+"filename": "poems_de.json",
+"version": 1,
+"path": "DE_POEMS_SHA/poems_de.json"
+}
+]
+
+translations.json
